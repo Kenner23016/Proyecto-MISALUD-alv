@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_inicio" android:icon="@drawable/ic_medical_cross" android:title="Inicio" />
+        <item android:id="@+id/nav_citas" android:icon="@drawable/ic_calendar" android:title="Citas asignadas" />
+        <item android:id="@+id/nav_expedientes" android:icon="@drawable/ic_folder" android:title="Expedientes" />
+        <item android:id="@+id/nav_consultas" android:icon="@drawable/ic_list" android:title="Consultas" />
+    </group>
+    <item android:id="@+id/nav_logout" android:icon="@drawable/ic_logout" android:title="Cerrar sesión" />
+</menu>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta MiSalud: modo oscuro -->
+    <color name="ms_primary">#2DD4BF</color>
+    <color name="ms_primary_dark">#134E4A</color>
+    <color name="ms_secondary">#7DD3FC</color>
+    <color name="ms_background">#0F172A</color>
+    <color name="ms_surface">#1E293B</color>
+    <color name="ms_text">#F8FAFC</color>
+    <color name="ms_text_muted">#CBD5E1</color>
+    <color name="ms_success">#22C55E</color>
+    <color name="ms_warning">#FBBF24</color>
+    <color name="ms_danger">#F87171</color>
+    <color name="ms_card_border">#334155</color>
+    <color name="ms_chip_bg">#164E63</color>
+</resources>

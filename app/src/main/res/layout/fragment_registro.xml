@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_screen">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registro de paciente" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/ms_text" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Los datos se guardan en SQLite mediante Room." android:textSize="14sp" android:textColor="@color/ms_text_muted" android:layout_marginTop="4dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginTop="18dp">
+            <EditText android:id="@+id/edtNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre completo" android:inputType="textPersonName" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtCorreo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Correo" android:inputType="textEmailAddress" android:layout_marginTop="8dp" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtContrasena" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Contraseña" android:inputType="textPassword" android:layout_marginTop="8dp" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtFechaNacimiento" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Fecha de nacimiento. Ej: 01/01/2003" android:inputType="text" android:layout_marginTop="8dp" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <Button android:id="@+id/btnGuardar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Guardar registro" android:textColor="@color/white" android:background="@drawable/bg_button_primary" />
+
+            <Button
+                android:id="@+id/btnVolver"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="Volver"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

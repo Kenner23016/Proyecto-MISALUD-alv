@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_screen">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/tvTitulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Expediente médico" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/ms_text" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="El médico puede crear o actualizar el expediente del paciente." android:textColor="@color/ms_text_muted" android:layout_marginTop="4dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginTop="18dp">
+            <TextView android:id="@+id/tvPaciente" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Paciente" android:textColor="@color/ms_text" android:textStyle="bold" />
+            <Spinner android:id="@+id/spPacientes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+            <EditText android:id="@+id/edtTipoSangre" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Tipo de sangre" android:inputType="text" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtAlergias" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Alergias" android:inputType="textMultiLine" android:minLines="2" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtAntecedentes" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Antecedentes" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtObservaciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Observaciones" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <Button android:id="@+id/btnGuardar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Guardar expediente" android:textColor="@color/white" android:background="@drawable/bg_button_primary" />
+
+            <Button
+                android:id="@+id/btnCancelar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="Cancelar"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

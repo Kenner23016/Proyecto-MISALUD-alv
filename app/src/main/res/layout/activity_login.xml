@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="MiSalud" android:textSize="34sp" android:textStyle="bold" android:textColor="@color/ms_primary" android:gravity="center" android:layout_marginTop="44dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Citas médicas y expediente clínico" android:textSize="16sp" android:textColor="@color/ms_text_muted" android:gravity="center" android:layout_marginBottom="26dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Inicio de sesión" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/ms_text" />
+            <EditText android:id="@+id/edtCorreo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:hint="Correo electrónico" android:inputType="textEmailAddress" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtContrasena" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Contraseña" android:inputType="textPassword" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <Button android:id="@+id/btnIngresar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Ingresar" android:textColor="@color/white" android:background="@drawable/bg_button_primary" />
+
+            <Button
+                android:id="@+id/btnRegistro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="Crear cuenta de paciente"
+                android:textColor="@color/white" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Pruebas: admin@misalud.com / medico@misalud.com / paciente@misalud.com
+Contraseña: 1234" android:textColor="@color/ms_text_muted" android:textSize="13sp" android:gravity="center" />
+    </LinearLayout>
+</ScrollView>

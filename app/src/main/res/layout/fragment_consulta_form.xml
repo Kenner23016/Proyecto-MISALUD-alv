@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_screen">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/tvTitulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consulta médica" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/ms_text" />
+        <TextView android:id="@+id/tvDatosCita" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Datos de la cita" android:textColor="@color/ms_text_muted" android:layout_marginTop="4dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginTop="18dp">
+            <EditText android:id="@+id/edtDiagnostico" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Diagnóstico" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtTratamiento" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Tratamiento" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <EditText android:id="@+id/edtObservaciones" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Observaciones" android:inputType="textMultiLine" android:minLines="3" android:textColor="@color/ms_text" android:textColorHint="@color/ms_text_muted" android:backgroundTint="@color/ms_primary"/>
+            <Button android:id="@+id/btnGuardar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Guardar consulta" android:textColor="@color/white" android:background="@drawable/bg_button_primary" />
+
+            <Button
+                android:id="@+id/btnCancelar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_secondary"
+                android:text="Cancelar"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

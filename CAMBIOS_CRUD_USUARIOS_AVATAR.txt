@@ -1,0 +1,30 @@
+Cambios aplicados al CRUD de usuarios y gestión de avatar
+==========================================================
+
+1. Perfil propio desde el NavigationView
+- En el encabezado lateral se agregó avatar circular del usuario activo.
+- Al tocar la imagen o la información del encabezado se abre el formulario de edición del perfil propio.
+- Médico, paciente y administrador pueden cambiar su nombre, correo, contraseña, avatar y datos específicos según su rol.
+- El rol propio queda bloqueado para evitar que un usuario se cambie su propio rol desde el perfil.
+
+2. Gestión avanzada desde la pestaña Usuarios del administrador
+- El administrador puede tocar un usuario en la lista y abrir el formulario de edición.
+- El administrador puede cambiar información general: nombre, correo, contraseña y avatar.
+- El administrador puede cambiar el rol entre paciente, médico y administrador.
+- Si el rol seleccionado es paciente, se puede actualizar fecha de nacimiento.
+- Si el rol seleccionado es médico, se puede actualizar especialidad.
+- El administrador puede eliminar usuarios médicos y pacientes. No se permite eliminar administradores directamente.
+
+3. Imágenes / avatares
+- Se agregó el campo avatar a la entidad Usuario.
+- Se agregaron avatares básicos seleccionables.
+- También se permite seleccionar una foto desde el dispositivo mediante ACTION_OPEN_DOCUMENT.
+- El avatar se muestra en el encabezado lateral y en la lista de usuarios.
+
+4. Protección ante salida sin guardar
+- El formulario detecta cambios sin guardar.
+- Si el usuario intenta cancelar o volver atrás después de modificar datos, se muestra una advertencia para evitar perder cambios accidentalmente.
+
+5. Base de datos
+- Se actualizó la versión de Room de 1 a 2 por el nuevo campo avatar en la tabla usuarios.
+- El proyecto usa fallbackToDestructiveMigration(), por lo que al instalar esta versión sobre una base anterior se recreará la base local.

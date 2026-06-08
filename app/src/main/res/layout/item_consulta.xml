@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp" android:layout_margin="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="36dp" android:layout_height="36dp" android:src="@drawable/ic_medical_cross" android:contentDescription="Icono consulta" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:id="@+id/tvPaciente" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Paciente" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/ms_text" />
+            <TextView android:id="@+id/tvMedicoFecha" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Médico - Fecha" android:textColor="@color/ms_text_muted" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/tvDiagnostico" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Diagnóstico" android:textColor="@color/ms_text" android:layout_marginTop="10dp" />
+    <TextView android:id="@+id/tvTratamiento" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tratamiento" android:textColor="@color/ms_text_muted" android:layout_marginTop="4dp" />
+</LinearLayout>

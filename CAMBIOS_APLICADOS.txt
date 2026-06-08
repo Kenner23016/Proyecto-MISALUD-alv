@@ -1,0 +1,27 @@
+Cambios aplicados al proyecto MiSalud
+
+1. Sesión local en Room
+- LoginActivity ahora revisa la tabla sesion_local al abrir la app.
+- Si existe una sesión activa y el usuario todavía existe en la base de datos, entra directamente al panel principal.
+- Si la sesión queda inválida, se cierra en la base local.
+- El cierre de sesión se centralizó en MainActivity y actualiza la tabla sesion_local.
+
+2. NavigationView + BottomNavigationView
+- activity_main.xml ahora usa DrawerLayout.
+- Se agregó NavigationView lateral con cabecera personalizada.
+- Se mantiene BottomNavigationView inferior.
+- Los menús se cargan según rol: administrador, médico o paciente.
+- El botón superior tipo hamburguesa abre el menú lateral.
+- El menú lateral incluye navegación y opción Cerrar sesión.
+
+3. Archivos agregados/modificados
+- LoginActivity.java
+- MainActivity.java
+- HomeFragment.java
+- activity_main.xml
+- nav_header.xml
+- ic_menu.xml
+- menu_drawer_admin.xml
+- menu_drawer_medico.xml
+- menu_drawer_paciente.xml
+- build.gradle.kts
